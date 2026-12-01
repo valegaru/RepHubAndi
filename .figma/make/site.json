@@ -1,0 +1,10 @@
+{
+  "description": "Presenta una plataforma con información sobre su funcionamiento, funciones y acceso, además de preguntas frecuentes y formularios para iniciar sesión o solicitar acceso.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
